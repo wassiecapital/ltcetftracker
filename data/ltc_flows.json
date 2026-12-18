@@ -1,7 +1,7 @@
 {
  "asset": "LTC",
  "asset_name": "Litecoin",
- "updated_utc": "2026-12-18T02:32:02+00:00",
+ "updated_utc": "2026-12-18T16:51:41+00:00",
  "method": "flow = change in shares outstanding x NAV, per fund, per trading day; NAV recomputed as net assets / shares outstanding",
  "funds": [
   {
@@ -51,14 +51,14 @@
  ],
  "coins_held": {
   "LTCUSD": {
-   "ltc": 220985.7,
-   "as_of": "2026-12-17"
+   "ltc": 220979.95,
+   "as_of": "2026-12-18"
   }
  },
  "coins_total": {
-  "amount": 220985.7,
+  "amount": 220979.95,
   "unit": "LTC",
-  "as_of": "2026-12-17"
+  "as_of": "2026-12-18"
  },
  "series": [
   {
@@ -5226,6 +5226,24 @@
    },
    "flow": 397363.24,
    "net_assets": 9040013.52,
+   "cum_flow": 17692244.5
+  },
+  {
+   "date": "2026-12-17",
+   "by_fund": {
+    "LTCC": {
+     "date": "2026-12-17",
+     "shares": 910000.0,
+     "net_assets": 9222845.89,
+     "nav": 10.134995,
+     "market_price": 10.11,
+     "premium_discount": -0.23,
+     "spread_30d": 0.38,
+     "flow": 0.0
+    }
+   },
+   "flow": 0.0,
+   "net_assets": 9222845.89,
    "cum_flow": 17692244.5
   }
  ],
