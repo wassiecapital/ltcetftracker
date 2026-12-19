@@ -1,7 +1,7 @@
 {
  "asset": "LTC",
  "asset_name": "Litecoin",
- "updated_utc": "2026-12-18T16:51:41+00:00",
+ "updated_utc": "2026-12-19T02:24:24+00:00",
  "method": "flow = change in shares outstanding x NAV, per fund, per trading day; NAV recomputed as net assets / shares outstanding",
  "funds": [
   {
@@ -5255,8 +5255,8 @@
     "OTC"
    ],
    "has_8a": false,
-   "latest_form": "10-Q",
-   "latest_form_date": "2026-11-10",
+   "latest_form": "D/A",
+   "latest_form_date": "2026-12-18",
    "action": "no 8-A yet"
   }
  ],
